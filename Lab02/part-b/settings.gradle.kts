@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Lab2."
+rootProject.name = "CSC402 Lab2"
 include(":app")
