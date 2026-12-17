@@ -3,10 +3,12 @@ package sa.edu.iau.cshj.studyplanner.ui
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -22,13 +24,15 @@ import sa.edu.iau.cshj.studyplanner.ui.theme.StudyPlannerTheme
 data class PlannerUiState(
     val greeting: String = "",
     val totalTasks: Int = 0,
-    val doneTasks: Int = 0
+    val doneTasks: Int = 0,
+    val tasks: List<String> = emptyList()
 )
 
 @Composable
 fun PlannerHomeScreen(
     uiState: PlannerUiState,
     onMarkDoneClick: () -> Unit,
+    onTaskClick: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     Surface(modifier = modifier.fillMaxSize()) {
@@ -46,21 +50,38 @@ fun PlannerHomeScreen(
             ) {
                 Text("Mark one task done")
             }
+            Text("My study tasks", style = MaterialTheme.typography.titleMedium)
+            uiState.tasks.forEach { task ->
+                OutlinedButton(
+                    onClick = { onTaskClick(task) },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(task)
+                }
+            }
         }
     }
 }
 
 @Composable
-fun PlannerHomeRoute() {
+fun PlannerHomeRoute(onTaskClick: (String) -> Unit) {
     var uiState by remember {
-        mutableStateOf(PlannerUiState("Hello, Rimas", totalTasks = 7, doneTasks = 3))
+        mutableStateOf(
+            PlannerUiState(
+                greeting = "Hello, Rimas",
+                totalTasks = 3,
+                doneTasks = 0,
+                tasks = listOf("Lab 5 report", "Revise CSC 402 Lecture 4", "Practice Kotlin lambdas")
+            )
+        )
     }
 
     PlannerHomeScreen(
         uiState = uiState,
         onMarkDoneClick = {
             uiState = uiState.copy(doneTasks = uiState.doneTasks + 1)
-        }
+        },
+        onTaskClick = onTaskClick
     )
 }
 
@@ -69,8 +90,14 @@ fun PlannerHomeRoute() {
 private fun PlannerHomeNothingDonePreview() {
     StudyPlannerTheme {
         PlannerHomeScreen(
-            uiState = PlannerUiState("Hello, Rimas", totalTasks = 7, doneTasks = 0),
-            onMarkDoneClick = {}
+            uiState = PlannerUiState(
+                greeting = "Hello, Rimas",
+                totalTasks = 3,
+                doneTasks = 0,
+                tasks = listOf("Lab 5 report", "Revise CSC 402 Lecture 4", "Practice Kotlin lambdas")
+            ),
+            onMarkDoneClick = {},
+            onTaskClick = {}
         )
     }
 }
@@ -80,8 +107,14 @@ private fun PlannerHomeNothingDonePreview() {
 private fun PlannerHomeAllDonePreview() {
     StudyPlannerTheme {
         PlannerHomeScreen(
-            uiState = PlannerUiState("Hello, Rimas", totalTasks = 7, doneTasks = 7),
-            onMarkDoneClick = {}
+            uiState = PlannerUiState(
+                greeting = "Hello, Rimas",
+                totalTasks = 3,
+                doneTasks = 3,
+                tasks = listOf("Lab 5 report", "Revise CSC 402 Lecture 4", "Practice Kotlin lambdas")
+            ),
+            onMarkDoneClick = {},
+            onTaskClick = {}
         )
     }
 }
