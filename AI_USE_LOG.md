@@ -7,3 +7,5 @@
 | 2026-12-17 | Claude | Lab 2 Part B | Help cleaning my tasks 6-11 project, moving the shared colours to `LabColors.kt`, adding a task menu | Built and ran each screen |
 | 2026-12-17 | Claude | Lab 3 | Help writing the profile card, modifier puzzle, theme and Scaffold screen | Checked the previews in light and dark mode |
 | 2026-12-17 | Claude | All labs | Help organising all labs into one repository and writing the README files | Reviewed the READMEs |
+| 2026-12-17 | Claude | Lecture 8 and 10 (Room) | Asked why the build failed with "too many arguments" in `StudyDatabase_Impl.kt` | The Room code generator wrote Arabic digits because my PC language is Arabic. Added `-Duser.language=en -Duser.country=US` to `gradle.properties`, rebuilt, and checked tasks are still saved after restarting the app |
+| 2026-12-17 | Claude | All labs | Help running each app on the emulator and taking the screenshots | Checked every screenshot matches the running app |
