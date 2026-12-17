@@ -30,4 +30,4 @@ Modifiers are applied in order from the outside in. Padding before background sh
 
 ## Screenshots
 
-See the `screenshots` folder.
+<img src="screenshots/01-profile-screen.png" width="220" alt="01-profile-screen">

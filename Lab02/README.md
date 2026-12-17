@@ -40,4 +40,10 @@ The shared colours are in `ui/theme/LabColors.kt`.
 
 ## Screenshots
 
-See the `screenshots` folder.
+<img src="screenshots/00-task-menu.png" width="220" alt="00-task-menu">
+<img src="screenshots/06-welcome-screen.png" width="220" alt="06-welcome-screen">
+<img src="screenshots/07-student-id-card.png" width="220" alt="07-student-id-card">
+<img src="screenshots/08-attendance-counter.png" width="220" alt="08-attendance-counter">
+<img src="screenshots/09-greeting-card.png" width="220" alt="09-greeting-card">
+<img src="screenshots/10-course-list.png" width="220" alt="10-course-list">
+<img src="screenshots/11-task-tracker.png" width="220" alt="11-task-tracker">

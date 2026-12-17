@@ -50,4 +50,4 @@
 
 ## Screenshots
 
-See the `screenshots` folder.
+<img src="screenshots/01-running-app.png" width="220" alt="01-running-app">

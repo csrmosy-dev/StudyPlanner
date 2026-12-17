@@ -15,4 +15,6 @@ Lab 6 (Part 3) is not included.
 
 ## Screenshots
 
-See the `screenshots` folder.
+<img src="screenshots/01-home-task-list.png" width="220" alt="01-home-task-list">
+<img src="screenshots/02-task-detail.png" width="220" alt="02-task-detail">
+<img src="screenshots/03-share-sheet.png" width="220" alt="03-share-sheet">

@@ -17,4 +17,7 @@ Lecture 8 built the Today screen with a ViewModel and `StateFlow`. Lecture 10 re
 
 ## Screenshots
 
-See the `screenshots` folder.
+<img src="screenshots/01-empty-list.png" width="220" alt="01-empty-list">
+<img src="screenshots/02-two-tasks-added.png" width="220" alt="02-two-tasks-added">
+<img src="screenshots/03-task-ticked.png" width="220" alt="03-task-ticked">
+<img src="screenshots/04-after-restart-saved.png" width="220" alt="04-after-restart-saved">
