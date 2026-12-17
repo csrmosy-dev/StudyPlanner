@@ -1,0 +1,35 @@
+package edu.iau.cshj.csc402.lab3.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val TeamSourceTeal = Color(0xFF0D5C5C)
+
+val PrimaryLight = Color(0xFF0D5C5C)
+val OnPrimaryLight = Color(0xFFFFFFFF)
+val PrimaryContainerLight = Color(0xFFA6EFEE)
+val OnPrimaryContainerLight = Color(0xFF002020)
+val SecondaryLight = Color(0xFF4A6362)
+val OnSecondaryLight = Color(0xFFFFFFFF)
+val TertiaryLight = Color(0xFF7A5900)
+val OnTertiaryLight = Color(0xFFFFFFFF)
+val SurfaceLight = Color(0xFFF4FBFA)
+val OnSurfaceLight = Color(0xFF161D1D)
+val SurfaceVariantLight = Color(0xFFDAE5E4)
+val OnSurfaceVariantLight = Color(0xFF3F4948)
+val BackgroundLight = Color(0xFFF4FBFA)
+val OnBackgroundLight = Color(0xFF161D1D)
+
+val PrimaryDark = Color(0xFF8AD3D2)
+val OnPrimaryDark = Color(0xFF003737)
+val PrimaryContainerDark = Color(0xFF004F4F)
+val OnPrimaryContainerDark = Color(0xFFA6EFEE)
+val SecondaryDark = Color(0xFFB0CCCB)
+val OnSecondaryDark = Color(0xFF1B3534)
+val TertiaryDark = Color(0xFFF2C063)
+val OnTertiaryDark = Color(0xFF412D00)
+val SurfaceDark = Color(0xFF0E1514)
+val OnSurfaceDark = Color(0xFFDDE4E3)
+val SurfaceVariantDark = Color(0xFF3F4948)
+val OnSurfaceVariantDark = Color(0xFFBEC9C8)
+val BackgroundDark = Color(0xFF0E1514)
+val OnBackgroundDark = Color(0xFFDDE4E3)
