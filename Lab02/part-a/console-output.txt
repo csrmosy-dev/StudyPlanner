@@ -1,0 +1,38 @@
+CSC 402 has 28 students enrolled (3 credit hours).
+CSC 402 has 30 students enrolled (3 credit hours).
+University name length: 38
+Is elective: false
+
+Welcome to CSC 402, Rimas!
+Welcome to CSC 401, Rimas!
+Positional: 88.0
+Named: 88.0
+----------------------------------------
+CSC 402 Lab 2
+----------------------------------------
+
+97   A+       Pass
+88   B+       Pass
+74   C        Pass
+61   D        Pass
+45   F        Fail
+130  Invalid  Invalid
+
+19
+null
+no nickname set
+Team: Team Falcon (11 characters)
+Team not registered yet
+
+Course(code=CSC 402, title=Mobile Application Programming, credits=3, days=Mon / Wed)
+Course(code=CSC 311, title=Database Systems, credits=4, days=Sun / Tue)
+Course(code=CSC 340, title=Operating Systems, credits=3, days=Mon / Wed)
+Course(code=MATH 202, title=Discrete Mathematics, credits=3, days=Sun / Thu)
+Course(code=ENG 214, title=Technical Writing, credits=2, days=Tue)
+[Course(code=CSC 402, title=Mobile Application Programming, credits=3, days=Mon / Wed), Course(code=CSC 311, title=Database Systems, credits=4, days=Sun / Tue), Course(code=CSC 340, title=Operating Systems, credits=3, days=Mon / Wed), Course(code=MATH 202, title=Discrete Mathematics, credits=3, days=Sun / Thu)]
+[CSC 402, CSC 311, CSC 340, MATH 202, ENG 214]
+Total credit hours: 15
+Mobile Application Programming
+Course not found
+Course(code=CSC 402, title=Mobile Application Programming, credits=4, days=Mon / Wed)
+Course(code=CSC 402, title=Mobile Application Programming, credits=3, days=Mon / Wed)
