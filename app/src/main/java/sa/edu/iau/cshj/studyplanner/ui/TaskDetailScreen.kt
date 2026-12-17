@@ -16,10 +16,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import sa.edu.iau.cshj.studyplanner.model.findTask
 import sa.edu.iau.cshj.studyplanner.ui.theme.StudyPlannerTheme
 
 data class TaskDetailUiState(
-    val title: String = ""
+    val title: String = "",
+    val course: String = ""
 )
 
 @Composable
@@ -36,7 +38,7 @@ fun TaskDetailScreen(
                 .padding(24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            Text("Task", style = MaterialTheme.typography.labelLarge)
+            Text(uiState.course, style = MaterialTheme.typography.labelLarge)
             Text(uiState.title, style = MaterialTheme.typography.headlineMedium)
             Button(onClick = onShareClick) { Text("Share") }
             OutlinedButton(onClick = onBackClick) { Text("Back") }
@@ -45,11 +47,13 @@ fun TaskDetailScreen(
 }
 
 @Composable
-fun TaskDetailRoute(title: String, onBackClick: () -> Unit) {
+fun TaskDetailRoute(id: Int, onBackClick: () -> Unit) {
     val context = LocalContext.current
+    val task = findTask(id)
+    val title = task?.title ?: "Unknown task"
 
     TaskDetailScreen(
-        uiState = TaskDetailUiState(title = title),
+        uiState = TaskDetailUiState(title = title, course = task?.course ?: ""),
         onShareClick = {
             val send = Intent(Intent.ACTION_SEND).apply {
                 putExtra(Intent.EXTRA_TEXT, "Today I'm studying: $title")
@@ -61,12 +65,12 @@ fun TaskDetailRoute(title: String, onBackClick: () -> Unit) {
     )
 }
 
-@Preview(showBackground = true, name = "Lab report task")
+@Preview(showBackground = true, name = "Lab task")
 @Composable
-private fun TaskDetailLabReportPreview() {
+private fun TaskDetailLabPreview() {
     StudyPlannerTheme {
         TaskDetailScreen(
-            uiState = TaskDetailUiState("Lab 5 report"),
+            uiState = TaskDetailUiState("Lab 7 task list", "CSC 402"),
             onShareClick = {},
             onBackClick = {}
         )
@@ -78,7 +82,7 @@ private fun TaskDetailLabReportPreview() {
 private fun TaskDetailRevisionPreview() {
     StudyPlannerTheme {
         TaskDetailScreen(
-            uiState = TaskDetailUiState("Revise CSC 402 Lecture 4"),
+            uiState = TaskDetailUiState("Revise Lecture 7 slides", "CSC 402"),
             onShareClick = {},
             onBackClick = {}
         )
